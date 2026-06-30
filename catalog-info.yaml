@@ -1,0 +1,16 @@
+---
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: savmware.vmmanagement
+  description: playbook repo by ssp
+  tags:
+    - ansible
+    - collection
+  annotations:
+    backstage.io/techdocs-ref: dir:.
+    github.com/project-slug: self-service-portal/collection-by-ssap3
+spec:
+  type: collection-project
+  lifecycle: production
+  owner: user:default/admin
